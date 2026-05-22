@@ -1,0 +1,9 @@
+# Human-in-the-Loop POC — Dependencies
+# Install: pip install -r requirements.txt
+
+# LangGraph — graph-based agent framework with built-in HITL interrupts
+langgraph>=0.2.0
+
+# LangChain OpenAI integration (optional — only needed for live LLM responses)
+# The demos run in mock mode without an API key; remove if not needed.
+langchain-openai>=0.1.0
